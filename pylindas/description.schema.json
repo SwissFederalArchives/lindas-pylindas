@@ -49,6 +49,11 @@
       "type": "string",
       "format": "date-time"
     },
+
+    "Date Published": {
+      "type": "string",
+      "format": "date-time"
+    },
     "Contact Point": {
       "$ref": "#/definitions/ContactPoint"
     },
