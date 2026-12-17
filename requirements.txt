@@ -7,7 +7,7 @@ PyYAML==6.0.2; python_version < "3.14"
 PyYAML==6.0.4; python_version >= "3.14"
 rdflib==7.0.0; python_version < "3.14"
 rdflib==7.6.0; python_version >= "3.14"
-requests==2.32.3
+requests==2.33.0
 sparql-dataframe==0.4
 SPARQLWrapper==2.0.0
 jsonschema==4.23.0
